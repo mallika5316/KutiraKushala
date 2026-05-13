@@ -3,9 +3,11 @@ package com.kutira.kushala.detail
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.widget.Toast
 import androidx.lifecycle.ViewModelProvider
 import com.bumptech.glide.Glide
 import com.kutira.kushala.BaseActivity
+import com.kutira.kushala.R
 import com.kutira.kushala.adapter.ProductAdapter
 import com.kutira.kushala.databinding.ActivitySellerDetailBinding
 import com.kutira.kushala.model.Seller
@@ -33,6 +35,7 @@ class SellerDetailActivity : BaseActivity() {
         sellerViewModel.loadSellerData(sellerId)
         sellerViewModel.loadProducts(sellerId)
         buyerViewModel.incrementViewCount(sellerId)
+        buyerViewModel.checkIsSaved(sellerId)
 
         sellerViewModel.seller.observe(this) { seller ->
             seller?.let { updateUI(it) }
@@ -41,6 +44,23 @@ class SellerDetailActivity : BaseActivity() {
         sellerViewModel.products.observe(this) { products ->
             productAdapter.submitList(products)
             binding.tvDetailProductsCount.text = "📦 ${products.size} products"
+        }
+
+        buyerViewModel.isSaved.observe(this) { isSaved ->
+            if (isSaved) {
+                binding.btnSaveSeller.setImageResource(android.R.drawable.btn_star_big_on)
+            } else {
+                binding.btnSaveSeller.setImageResource(android.R.drawable.btn_star_big_off)
+            }
+        }
+
+        binding.btnSaveSeller.setOnClickListener {
+            val seller = sellerViewModel.seller.value
+            if (seller != null) {
+                buyerViewModel.toggleSaveSeller(seller)
+                val message = if (buyerViewModel.isSaved.value == true) "Removed from Saved" else "Saved to favorites"
+                Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
+            }
         }
 
         binding.btnCallNow.setOnClickListener {
@@ -94,7 +114,13 @@ class SellerDetailActivity : BaseActivity() {
         binding.tvDetailAdvance.text = "Accepts Advance Booking: ${if (seller.acceptsAdvance) "Yes" else "No"}"
 
         if (seller.teamPhotoUrl.isNotEmpty()) {
-            Glide.with(this).load(seller.teamPhotoUrl).into(binding.ivDetailTeamPhoto)
+            if (seller.teamPhotoUrl.startsWith("base64:")) {
+                val base64String = seller.teamPhotoUrl.removePrefix("base64:")
+                val imageBytes = android.util.Base64.decode(base64String, android.util.Base64.DEFAULT)
+                Glide.with(this).load(imageBytes).into(binding.ivDetailTeamPhoto)
+            } else {
+                Glide.with(this).load(seller.teamPhotoUrl).into(binding.ivDetailTeamPhoto)
+            }
         }
     }
 }

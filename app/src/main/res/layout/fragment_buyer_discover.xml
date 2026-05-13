@@ -14,7 +14,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Discover"
+            android:text="@string/discover"
             android:textSize="28sp"
             android:textStyle="bold"
             android:textColor="@color/primary" />
@@ -22,7 +22,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Explore skilled hands near you"
+            android:text="@string/explore_tagline"
             android:textColor="@color/text_secondary"
             android:layout_marginBottom="16dp"/>
 
@@ -35,46 +35,58 @@
                 android:id="@+id/chipGroupCategories"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                app:singleSelection="true">
+                app:singleSelection="true"
+                app:selectionRequired="true"
+                app:checkedChip="@+id/chipAll">
                 <com.google.android.material.chip.Chip
                     android:id="@+id/chipAll"
                     style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="All"
-                    android:checked="true"/>
+                    android:text="@string/all"
+                    android:tag="All" />
                 <com.google.android.material.chip.Chip
+                    android:id="@+id/chipFood"
                     style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Food"/>
+                    android:text="@string/cat_food"
+                    android:tag="Food" />
                 <com.google.android.material.chip.Chip
+                    android:id="@+id/chipCraft"
                     style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Craft"/>
+                    android:text="@string/cat_craft"
+                    android:tag="Craft" />
                 <com.google.android.material.chip.Chip
+                    android:id="@+id/chipTextile"
                     style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Textile"/>
+                    android:text="@string/cat_textile"
+                    android:tag="Textile" />
                 <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAgarbatti"
                     style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Agarbatti"/>
+                    android:text="@string/cat_agarbatti"
+                    android:tag="Agarbatti" />
                 <com.google.android.material.chip.Chip
+                    android:id="@+id/chipPapad"
                     style="@style/Widget.Material3.Chip.Filter"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Papad"/>
+                    android:text="@string/cat_papad"
+                    android:tag="Papad" />
             </com.google.android.material.chip.ChipGroup>
         </HorizontalScrollView>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Available Now"
+            android:text="@string/available_now"
             android:textSize="18sp"
             android:textStyle="bold"
             android:textColor="@color/on_background"
@@ -91,7 +103,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Recently Added"
+            android:text="@string/recently_added"
             android:textSize="18sp"
             android:textStyle="bold"
             android:textColor="@color/on_background"
