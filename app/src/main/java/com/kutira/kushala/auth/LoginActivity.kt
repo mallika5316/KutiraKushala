@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.lifecycle.ViewModelProvider
 import com.kutira.kushala.BaseActivity
+import com.kutira.kushala.R
 import com.kutira.kushala.databinding.ActivityLoginBinding
 import com.kutira.kushala.seller.SellerDashboardActivity
 import com.kutira.kushala.buyer.BuyerDashboardActivity
@@ -28,7 +29,7 @@ class LoginActivity : BaseActivity() {
             if (email.isNotEmpty() && password.isNotEmpty()) {
                 viewModel.login(email, password)
             } else {
-                Toast.makeText(this, "Please fill all fields", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, R.string.fill_all_fields, Toast.LENGTH_SHORT).show()
             }
         }
 
@@ -40,7 +41,7 @@ class LoginActivity : BaseActivity() {
             result.onSuccess { user ->
                 navigateToDashboard(user.role)
             }.onFailure {
-                Toast.makeText(this, "Login Failed: ${it.message}", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.login_failed, it.message), Toast.LENGTH_SHORT).show()
             }
         }
     }

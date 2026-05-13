@@ -50,4 +50,97 @@
     <string name="kannada">ಕನ್ನಡ</string>
     <string name="save_profile">Save Profile</string>
     <string name="logout">Logout</string>
+    <string name="saving">Saving&#8230;</string>
+
+    <string name="explore_tagline">Explore skilled hands near you</string>
+    <string name="available_now">Available Now</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="taking_orders">Taking Orders</string>
+    <string name="busy_closed">Busy/Closed</string>
+    <string name="units_available">%1$s units available</string>
+
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="fill_required_fields">Please fill all required fields</string>
+    <string name="login_failed">Login Failed: %1$s</string>
+    <string name="registration_failed">Registration Failed: %1$s</string>
+    <string name="product_saved">Product saved successfully!</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="profile_updated">Profile updated successfully</string>
+
+    <string name="name_category_required">Product Name and Category are required</string>
+    <string name="seller_not_loaded">Seller data not loaded yet</string>
+    <string name="capacity_updated">Capacity updated successfully</string>
+    <string name="update_failed_prefix">Update failed: %1$s</string>
+    <string name="contact_buyer">Contact Buyer: %1$s</string>
+    <string name="inquiry_sent">Inquiry sent to seller!</string>
+    <string name="inquiry_failed">Failed to send inquiry</string>
+    <string name="recent_inquiries">Recent Inquiries</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="interested_in">Interested in: %1$s</string>
+    <string name="about_business">About the Business</string>
+    <string name="product_catalog">Product Catalog</string>
+    <string name="call_now">Call Now</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="inquire_purchase">Inquire for Purchase</string>
+    <string name="close">Close</string>
+    <string name="set_daily_capacity">Set Daily\nCapacity</string>
+    <string name="seasonal_availability">Seasonal Availability (Active Months)</string>
+    <string name="last_updated">Last updated: %1$s</string>
+    <string name="available_label">Available</string>
+    <string name="used_buffer">Used/Buffer</string>
+    <string name="percent_available">%1$d%%\nAvailable</string>
+
+    <string name="saved_sellers">Saved Sellers</string>
+    <string name="no_saved_sellers">No saved sellers yet.</string>
+    <string name="filter">Filter</string>
+    <string name="all">All</string>
+    <string name="orders">Orders</string>
+    <string name="views">Views</string>
+    <string name="products">Products</string>
+    <string name="buyer_profile">Buyer Profile</string>
+    <string name="add_new_product">Add New Product</string>
+    <string name="product_photos_limit">Product Photos (Max 3)</string>
+    <string name="time">Time</string>
+    <string name="buyer_name_placeholder">Buyer Name</string>
+    <string name="namaste_seller">Namaste, %1$s!</string>
+    <string name="shop_open">Your shop is OPEN</string>
+    <string name="shop_closed">Your shop is CLOSED</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    <string name="title">Title</string>
+    <string name="skill_area">Skill Area</string>
+    <string name="location">Location</string>
+    <string name="skill_badge">Skill Badge</string>
+    <string name="units_available_this_week">Units Available This Week</string>
+
+    <string name="cat_food">Food</string>
+    <string name="cat_craft">Craft</string>
+    <string name="cat_textile">Textile</string>
+    <string name="cat_agarbatti">Agarbatti</string>
+    <string name="cat_papad">Papad</string>
+
+    <string name="month_jan">Jan</string>
+    <string name="month_feb">Feb</string>
+    <string name="month_mar">Mar</string>
+    <string name="month_apr">Apr</string>
+    <string name="month_may">May</string>
+    <string name="month_jun">Jun</string>
+    <string name="month_jul">Jul</string>
+    <string name="month_aug">Aug</string>
+    <string name="month_sep">Sep</string>
+    <string name="month_oct">Oct</string>
+    <string name="month_nov">Nov</string>
+    <string name="month_dec">Dec</string>
+
+    <string name="price_format">₹%1$.2f / %2$s</string>
+    <string name="min_qty_format">Min: %1$d %2$s</string>
+    <string name="views_format">👁 %1$d views</string>
+    <string name="rating_format">⭐ %1$.1f</string>
+    <string name="products_count_format">📦 %1$d products</string>
+    <string name="lead_time_format">Lead time: %1$d days</string>
+    <string name="available_units_format">🟢 Available: %1$d units this week</string>
+    <string name="not_taking_orders">🔴 Not Taking Orders</string>
+    <string name="advance_booking_format">Accepts Advance Booking: %1$s</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
 </resources>

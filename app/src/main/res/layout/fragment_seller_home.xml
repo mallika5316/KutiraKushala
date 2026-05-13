@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/background">
@@ -28,7 +29,7 @@
                     android:id="@+id/tvWelcome"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Namaste, Seller!"
+                    tools:text="Namaste, Seller!"
                     android:textColor="@color/white"
                     android:textSize="22sp"
                     android:textStyle="bold" />
@@ -38,7 +39,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Your shop is OPEN"
+                    tools:text="Your shop is OPEN"
                     android:textColor="@color/white"
                     android:textSize="16sp" />
             </LinearLayout>
@@ -73,7 +74,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Products"
+                        android:text="@string/products"
                         android:textSize="12sp"/>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
@@ -101,7 +102,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Orders"
+                        android:text="@string/orders"
                         android:textSize="12sp"/>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
@@ -129,7 +130,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Views"
+                        android:text="@string/views"
                         android:textSize="12sp"/>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
@@ -139,7 +140,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="Recent Inquiries"
+            android:text="@string/recent_inquiries"
             android:textSize="18sp"
             android:textStyle="bold"
             android:textColor="@color/on_background"/>
@@ -155,7 +156,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="Quick Actions"
+            android:text="@string/quick_actions"
             android:textSize="18sp"
             android:textStyle="bold"
             android:textColor="@color/on_background"/>
@@ -164,8 +165,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:columnCount="2"
-            android:rowCount="2">
+            android:columnCount="2">
 
             <Button
                 android:id="@+id/btnAddProductQuick"
@@ -173,7 +173,7 @@
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_margin="4dp"
-                android:text="Add Product"
+                android:text="@string/add_product"
                 style="@style/Widget.Material3.Button.TonalButton"/>
 
             <Button
@@ -182,7 +182,7 @@
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_margin="4dp"
-                android:text="Update Capacity"
+                android:text="@string/update_capacity"
                 style="@style/Widget.Material3.Button.TonalButton"/>
         </GridLayout>
 

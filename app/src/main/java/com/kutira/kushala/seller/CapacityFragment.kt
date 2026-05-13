@@ -59,7 +59,7 @@ class CapacityFragment : Fragment() {
 
         binding.btnUpdateCapacity.setOnClickListener {
             val currentSeller = viewModel.seller.value ?: run {
-                Toast.makeText(context, "Seller data not loaded yet", Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, getString(R.string.seller_not_loaded), Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
@@ -88,9 +88,9 @@ class CapacityFragment : Fragment() {
         viewModel.updateStatus.observe(viewLifecycleOwner) { status ->
             status?.let { (success, message) ->
                 if (success) {
-                    Toast.makeText(context, "Capacity updated successfully", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, getString(R.string.capacity_updated), Toast.LENGTH_SHORT).show()
                 } else {
-                    Toast.makeText(context, "Update failed: $message", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, getString(R.string.update_failed_prefix, message), Toast.LENGTH_SHORT).show()
                 }
                 viewModel.resetUpdateStatus()
             }
@@ -124,7 +124,7 @@ class CapacityFragment : Fragment() {
         }
 
         val sdf = SimpleDateFormat("dd MMM, hh:mm a", Locale.getDefault())
-        binding.tvLastUpdated.text = "Last updated: ${sdf.format(Date(seller.updatedAt))}"
+        binding.tvLastUpdated.text = getString(R.string.last_updated, sdf.format(Date(seller.updatedAt)))
 
         updateChart(seller)
     }
@@ -136,8 +136,8 @@ class CapacityFragment : Fragment() {
         
         if (totalCapacity > 0) {
             val used = (totalCapacity - available).coerceAtLeast(0f)
-            entries.add(PieEntry(available, "Available"))
-            entries.add(PieEntry(used, "Used/Buffer"))
+            entries.add(PieEntry(available, getString(R.string.available_label)))
+            entries.add(PieEntry(used, getString(R.string.used_buffer)))
             
             val dataSet = PieDataSet(entries, "")
             dataSet.colors = listOf(
@@ -149,11 +149,11 @@ class CapacityFragment : Fragment() {
             val data = PieData(dataSet)
             binding.capacityChart.data = data
             val percent = if (totalCapacity > 0) ((available/totalCapacity)*100).toInt() else 0
-            binding.capacityChart.centerText = "$percent%\nAvailable"
+            binding.capacityChart.centerText = getString(R.string.percent_available, percent)
             binding.capacityChart.invalidate()
         } else {
             binding.capacityChart.clear()
-            binding.capacityChart.centerText = "Set Daily\nCapacity"
+            binding.capacityChart.centerText = getString(R.string.set_daily_capacity)
         }
     }
 

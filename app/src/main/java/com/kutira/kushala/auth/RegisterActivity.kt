@@ -63,7 +63,7 @@ class RegisterActivity : BaseActivity() {
                 )
                 viewModel.register(user, password)
             } else {
-                Toast.makeText(this, "Please fill all required fields", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.fill_required_fields), Toast.LENGTH_SHORT).show()
             }
         }
 
@@ -75,7 +75,7 @@ class RegisterActivity : BaseActivity() {
             result.onSuccess { user ->
                 navigateToDashboard(user.role)
             }.onFailure {
-                Toast.makeText(this, "Registration Failed: ${it.message}", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, getString(R.string.registration_failed, it.message), Toast.LENGTH_SHORT).show()
             }
         }
     }

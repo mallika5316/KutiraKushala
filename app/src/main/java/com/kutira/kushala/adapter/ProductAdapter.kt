@@ -42,18 +42,27 @@ class ProductAdapter(private val onProductClick: (Product) -> Unit) :
                 val photoUrl = product.photoUrls[0]
                 if (photoUrl.startsWith("base64:")) {
                     val base64String = photoUrl.removePrefix("base64:")
-                    val imageBytes = Base64.decode(base64String, Base64.DEFAULT)
-                    Glide.with(binding.ivProduct.context)
-                        .load(imageBytes)
-                        .into(binding.ivProduct)
+                    try {
+                        val imageBytes = Base64.decode(base64String, Base64.DEFAULT)
+                        Glide.with(binding.ivProduct.context)
+                            .load(imageBytes)
+                            .centerCrop()
+                            .placeholder(android.R.drawable.ic_menu_gallery)
+                            .into(binding.ivProduct)
+                    } catch (e: Exception) {
+                        binding.ivProduct.setImageResource(android.R.drawable.ic_menu_report_image)
+                    }
                 } else {
                     Glide.with(binding.ivProduct.context)
                         .load(photoUrl)
+                        .centerCrop()
+                        .placeholder(android.R.drawable.ic_menu_gallery)
                         .into(binding.ivProduct)
                 }
             } else {
                 Glide.with(binding.ivProduct.context)
                     .load(android.R.drawable.ic_menu_gallery)
+                    .centerCrop()
                     .into(binding.ivProduct)
             }
 

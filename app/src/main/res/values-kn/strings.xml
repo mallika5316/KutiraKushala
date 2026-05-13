@@ -50,5 +50,13 @@
     <string name="kannada">ಕನ್ನಡ</string>
     <string name="save_profile">ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ</string>
     <string name="logout">ಲಾಗ್ ಔಟ್</string>
-    <string name="saving">ಉಳಿಸಲಾಗುತ್ತಿದೆ...</string>
+    <string name="saving">ಉಳಿಸಲಾಗುತ್ತಿದೆ&#8230;</string>
+
+    <string name="fill_all_fields">ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ</string>
+    <string name="fill_required_fields">ದಯವಿಟ್ಟು ಅಗತ್ಯವಿರುವ ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳನ್ನು ಭರ್ತಿ ಮಾಡಿ</string>
+    <string name="login_failed">ಲಾಗಿನ್ ವಿಫಲವಾಗಿದೆ: %1$s</string>
+    <string name="registration_failed">ನೋಂದಣಿ ವಿಫಲವಾಗಿದೆ: %1$s</string>
+    <string name="product_saved">ಉತ್ಪನ್ನವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ!</string>
+    <string name="error_prefix">ದೋಷ: %1$s</string>
+    <string name="profile_updated">ಪ್ರೊಫೈಲ್ ಯಶಸ್ವಿಯಾಗಿ ನವೀಕರಿಸಲಾಗಿದೆ</string>
 </resources>

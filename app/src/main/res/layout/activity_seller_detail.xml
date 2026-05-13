@@ -25,7 +25,8 @@
                 android:layout_height="match_parent"
                 android:scaleType="centerCrop"
                 android:src="@android:drawable/ic_menu_gallery"
-                app:layout_collapseMode="parallax" />
+                app:layout_collapseMode="parallax"
+                android:contentDescription="@string/profile" />
 
             <androidx.appcompat.widget.Toolbar
                 android:id="@+id/toolbar"
@@ -50,7 +51,7 @@
                 android:id="@+id/tvDetailBusinessName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Business Name"
+                android:text="@string/business_name"
                 android:textSize="24sp"
                 android:textStyle="bold"
                 android:textColor="@color/on_background"/>
@@ -59,7 +60,7 @@
                 android:id="@+id/tvDetailSkillArea"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Skill Badge"
+                android:text="@string/skill_badge"
                 android:textColor="@color/secondary"
                 android:textStyle="bold"
                 android:layout_marginTop="4dp"/>
@@ -73,13 +74,14 @@
                     android:layout_width="16dp"
                     android:layout_height="16dp"
                     android:src="@android:drawable/ic_menu_mylocation"
-                    app:tint="@color/text_secondary"/>
+                    app:tint="@color/text_secondary"
+                    android:importantForAccessibility="no" />
                 <TextView
                     android:id="@+id/tvDetailLocation"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="4dp"
-                    android:text="Location"
+                    android:text="@string/location"
                     android:textColor="@color/text_secondary"/>
             </LinearLayout>
 
@@ -92,20 +94,22 @@
                     android:id="@+id/tvDetailRating"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="⭐ 4.5"
+                    android:text="@string/rating_format"
                     android:textStyle="bold"/>
                 <TextView
                     android:id="@+id/tvDetailViews"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="16dp"
-                    android:text="👁 1.2k views"/>
+                    android:text="@string/views_format"
+                    android:textStyle="bold"/>
                 <TextView
                     android:id="@+id/tvDetailProductsCount"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="16dp"
-                    android:text="📦 12 products"/>
+                    android:text="@string/products_count_format"
+                    android:textStyle="bold"/>
             </LinearLayout>
 
             <com.google.android.material.card.MaterialCardView
@@ -124,7 +128,7 @@
                         android:id="@+id/tvDetailCapacityStatus"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="🟢 Available: 300 units this week"
+                        android:text="@string/available_units_format"
                         android:textStyle="bold"
                         android:textSize="16sp"/>
                     <TextView
@@ -132,12 +136,12 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:text="Lead time: 3-5 days"/>
+                        android:text="@string/lead_time_format"/>
                     <TextView
                         android:id="@+id/tvDetailAdvance"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Accepts Advance Booking: Yes"/>
+                        android:text="@string/advance_booking_format"/>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
@@ -145,7 +149,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
-                android:text="Product Catalog"
+                android:text="@string/product_catalog"
                 android:textSize="18sp"
                 android:textStyle="bold"/>
 
@@ -161,7 +165,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
-                android:text="About the Business"
+                android:text="@string/about_business"
                 android:textSize="18sp"
                 android:textStyle="bold"/>
             <TextView
@@ -169,7 +173,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Business description goes here..."/>
+                android:text="@string/business_description"/>
 
             <Space
                 android:layout_width="match_parent"
@@ -195,7 +199,7 @@
                 android:layout_height="60dp"
                 android:layout_weight="1"
                 android:layout_marginEnd="4dp"
-                android:text="Call Now"
+                android:text="@string/call_now"
                 app:icon="@android:drawable/ic_menu_call"
                 style="@style/Widget.Material3.Button"/>
             <Button
@@ -204,7 +208,7 @@
                 android:layout_height="60dp"
                 android:layout_weight="1"
                 android:layout_marginStart="4dp"
-                android:text="WhatsApp"
+                android:text="@string/whatsapp"
                 android:backgroundTint="#25D366"
                 style="@style/Widget.Material3.Button"/>
             <ImageButton
@@ -213,7 +217,8 @@
                 android:layout_height="60dp"
                 android:layout_marginStart="8dp"
                 android:src="@android:drawable/btn_star"
-                android:background="?attr/selectableItemBackgroundBorderless"/>
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/saved" />
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
 
