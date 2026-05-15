@@ -34,5 +34,4 @@ Kutira Kushala is an Android application designed to empower cottage industries 
 2. Add your `google-services.json` file to the `app/` directory.
 3. Build and run the project on an emulator or physical device.
 
-## Contact
-For any queries or feedback, please reach out to the project maintainers.
+
